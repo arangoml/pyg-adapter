@@ -43,7 +43,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "black==23.3.0",
+    "black==26.10.1",
     "flake8==6.0.0",
     "Flake8-pyproject",
     "isort==5.12.0",
